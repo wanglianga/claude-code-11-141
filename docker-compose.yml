@@ -1,0 +1,10 @@
+services:
+  flow-orchestrator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: flow-orchestrator:latest
+    container_name: flow-orchestrator
+    ports:
+      - "8080:80"
+    restart: unless-stopped
